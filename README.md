@@ -1,6 +1,8 @@
 # ZERO-ScalexRUST(BETA)
 ZeroScale is a clean-room, ultra-low-RAM GPU spatial upscaler made with RUST for Windows 10/11 written in Rust and Direct3D 11. Built for minimal memory overhead and low display latency, it scales windowed and borderless games to fullscreen using zero-copy GPU capture and custom HLSL shaders.
 
+This is still under testing,report if you have encountered a bug email to (sagivallen44@gmail.com).
+
 ✨ Key Features
 
 • Dual Capture Backends:
